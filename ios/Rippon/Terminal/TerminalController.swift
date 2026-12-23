@@ -153,6 +153,11 @@ final class TerminalController: NSObject, ObservableObject {
         type(Array(text.utf8))
     }
 
+    /// Type the clipboard at the cursor, bracketed if the program asked for that.
+    func paste() {
+        view.paste(nil)
+    }
+
     /// Everything the user types goes through here.
     fileprivate func type(_ bytes: [UInt8]) {
         if sendingWheel {

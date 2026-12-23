@@ -47,6 +47,7 @@ change under `ios/`.
 | SSH activity | **⋯ → SSH activity** |
 | Scroll wheel / trackpad in the terminal | One-finger drag scrolls tmux's history (flick to keep going). Typing jumps back to the bottom |
 | Selecting text | Press and hold (the word under your finger is picked), keep holding and drag to stretch it, let go for Copy. Drag either end to adjust it; tap anywhere to clear |
+| Pasting | **⋯ → Paste**, or **Paste** in the press-and-hold menu. It goes in at the cursor |
 | Terminal text size | **⋯ → Text size** in a session, or Settings |
 
 ### Different on iPhone

@@ -33,6 +33,8 @@ struct SessionView: View {
             ToolbarItem(placement: .topBarTrailing) {
                 Menu {
                     Text(name)
+                    Button { terminal.paste() } label: { Label("Paste", systemImage: "doc.on.clipboard") }
+                        .disabled(pane != .terminal)
                     Button { workspace.reattach(name) } label: { Label("Reattach", systemImage: "arrow.triangle.2.circlepath") }
                         .keyboardShortcut("r", modifiers: [.command, .shift])
                     Menu {
